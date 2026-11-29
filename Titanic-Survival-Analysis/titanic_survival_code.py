@@ -34,7 +34,7 @@ print(pd.crosstab(data["Pclass"], data["Survived"]))
 
 print(pd.crosstab(data['Pclass'],data["Survived"], normalize='index')*100)
 
-print(data["Age"].describe())
+print(data["Age "].describe())
 print(data.groupby("Survived")["Age"].mean())
 print(pd.crosstab(data["SibSp"], data["Survived"]))
 print(pd.crosstab(data['SibSp'],data["Survived"], normalize='index')*100)
