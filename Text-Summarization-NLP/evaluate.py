@@ -10,7 +10,7 @@ from text_summarization import summarize_text
 
 DATA_PATH = "data/articles.csv"
 
-RESULTS_DIR = "results"
+RESULTS_DIR ="results"
 
 RESULTS_PATH = os.path.join(
     RESULTS_DIR,
